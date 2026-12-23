@@ -1,0 +1,28 @@
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+BUILD height 1.783 m at slider 0.629
+[WARN ] material.mhmaterial ....................: Patching input material line to cater for non-normalized key ('bumpTexture', 'bumpmapTexture')
+Info: Saved as "avatar_master.blend"
+BUILD lip gap columns 12 max 1.20 mm
+BUILD lip gap columns 3 max 0.20 mm
+BUILD lip gap columns 0 max 0.00 mm
+BUILD eyeball 1 [ 0.0303 -0.1221  1.6644] 0.0152
+BUILD eyeball -1 [-0.0282 -0.1221  1.6644] 0.0152
+Info: Packed 8 file(s)
+Info: Saved as "avatar.blend"
+BUILD tris {'Avatar': 49316, 'Hair': 14264, 'Eyes': 1060, 'Eyelashes': 368, 'Eyebrows': 192} 65200 | bones 53 | neck [ 0.    -0.003  1.496] crotch [ 0.099 -0.017  0.93 ] shoulder [ 0.167 -0.025  1.405]
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+OBJ import of 'base.obj' took 41.15 ms
+OBJ import of 'base.obj' took 46.70 ms
+OBJ import of 'base.obj' took 62.33 ms
+OBJ import of 'high-poly.obj' took 32.17 ms
+OBJ import of 'eyebrow005.obj' took 8.54 ms
+OBJ import of 'eyelashes02.obj' took 6.03 ms
+
+Blender quit
+
+real	4m17.440s
+user	0m0.199s
+sys	0m0.246s

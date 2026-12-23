@@ -1,0 +1,16 @@
+CHECK PASS every body vertex weighted min 1.00 max 1.00
+CHECK PASS height 1.784 m
+CHECK PASS studio saved camera, 4 lights, textures packed
+CHECK PASS body at least 95% quads 95.1% of 25278 faces
+CHECK PASS bone moves head {'Hair': 0.056, 'Eyes': 0.034, 'Eyebrows': 0.038, 'Eyelashes': 0.036}
+CHECK PASS bone moves upperarm_l {'Avatar': 0.184}
+CHECK PASS bone moves thigh_r {'Avatar': 0.293}
+CHECK PASS same skeleton as v1 largest joint shift 0.00 mm
+CHECK PASS same body shape as v1 median 0.00 mm, 99% under 2.4 mm, max 7.3 mm; head max 1.8 mm
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+CHECK PASS GLB size under 10 MB 4.7 MB
+CHECK PASS all materials textured 
+CHECK PASS GLB re-imports with skeleton ['Avatar', 'Eyebrows', 'Eyelashes', 'Eyes', 'Hair']
+CHECK PASS height after re-import 1.784
+RESULT ALL PASS

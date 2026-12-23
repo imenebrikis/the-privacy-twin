@@ -1,0 +1,19 @@
+CHECK PASS every body vertex weighted min 1.00 max 1.00
+CHECK PASS height 1.783 m
+CHECK PASS body all quads 13378 faces
+CHECK PASS bone moves head {'Hair': 0.056, 'Eyes': 0.035, 'Eyebrows': 0.038, 'Eyelashes': 0.036}
+CHECK PASS bone moves upperarm_l {'Avatar': 0.184}
+CHECK PASS bone moves thigh_r {'Avatar': 0.293}
+20:09:18 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+20:09:18 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+20:09:18 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+20:09:18 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+20:09:19 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+GLB materials [('Skin', 'OPAQUE', ['baseColorTexture', 'metallicFactor', 'metallicRoughnessTexture'], True), ('Eyebrows', 'BLEND', ['baseColorTexture', 'metallicFactor', 'roughnessFactor'], False), ('Eyelashes', 'BLEND', ['baseColorTexture', 'metallicFactor', 'roughnessFactor'], False), ('Eyes', 'BLEND', ['baseColorTexture', 'metallicFactor', 'roughnessFactor'], False), ('Hair', 'OPAQUE', ['baseColorTexture', 'metallicFactor', 'roughnessFactor'], True), ('HairEdge', 'BLEND', ['baseColorTexture', 'metallicFactor', 'roughnessFactor'], True)]
+GLB images [('body_normal', 'image/jpeg', 259), ('body_color', 'image/jpeg', 236), ('body_orm', 'image/jpeg', 168), ('brow_color', 'image/png', 80), ('lash_color', 'image/png', 122), ('eye_color', 'image/png', 761), ('hair_normal', 'image/jpeg', 416), ('hair_color', 'image/jpeg', 335), ('hair_color', 'image/png', 1153)]
+GLB extensions ['KHR_materials_specular']
+CHECK PASS GLB size under 10 MB 5.0 MB
+CHECK PASS all materials textured 
+CHECK PASS GLB re-imports with skeleton ['Avatar', 'Eyebrows', 'Eyelashes', 'Eyes', 'Hair']
+CHECK PASS height after re-import 1.783
+RESULT ALL PASS

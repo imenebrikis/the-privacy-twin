@@ -1,0 +1,9 @@
+# Local tools (735 MB): MPFB 2.0.18, its CC0 asset zip (over GitHub's 100 MB limit), Blender profile, tunnel program
+tools/
+# Automatic Blender backups and sharing leftovers
+*.blend1
+output/share/
+__pycache__/
+# Reference picture and comparisons showing it, kept on this computer only
+reference/option_c.png
+compare_option_c*.png
